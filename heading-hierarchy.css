@@ -1,0 +1,66 @@
+/* =============================================
+   Obsidian CSS Snippet: 标题层级优化 v2
+   - 字号明显梯度（越深越小）
+   - 分级左缩进
+   - 阅读视图 + 实时编辑器 双覆盖
+   ============================================= */
+
+/* ===== 阅读视图 ===== */
+.markdown-rendered h1 {
+  font-size: 1.25em !important;
+  font-weight: 700 !important;
+  margin-left: 0 !important;
+  border-bottom: 2px solid var(--color-accent);
+  padding-bottom: 4px;
+}
+
+.markdown-rendered h2 {
+  font-size: 1.1em !important;
+  font-weight: 700 !important;
+  margin-left: 0 !important;
+}
+
+.markdown-rendered h3 {
+  font-size: 1em !important;
+  font-weight: 600 !important;
+  margin-left: 1.5em !important;
+}
+
+.markdown-rendered h4 {
+  font-size: 1em !important;
+  font-weight: 600 !important;
+  margin-left: 3em !important;
+  color: var(--text-muted) !important;
+}
+
+.markdown-rendered h5 {
+  font-size: 0.9em !important;
+  font-weight: 500 !important;
+  margin-left: 4.5em !important;
+  color: var(--text-faint) !important;
+}
+
+/* ===== 实时编辑器（Live Preview）===== */
+.cm-line .cm-header-1 {
+  font-size: 1.25em !important;
+}
+
+.cm-line .cm-header-2 {
+  font-size: 1.1em !important;
+  padding-left: 0 !important;
+}
+
+.cm-line .cm-header-3 {
+  font-size: 1.1em !important;
+  padding-left: 1.5em !important;
+}
+
+.cm-line .cm-header-4 {
+  font-size: 1em !important;
+  padding-left: 3em !important;
+}
+
+.cm-line .cm-header-5 {
+  font-size: 0.9em !important;
+  padding-left: 4.5em !important;
+}
